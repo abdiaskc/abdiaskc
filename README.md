@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Abdias 👋
 
-<!--
-**abdiaskc/abdiaskc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** na Descomplica/UniAmérica (2º período), em São Paulo.
 
-Here are some ideas to get you started:
+## O que estou aprendendo
+- Java (fundamentos) e lógica de programação
+- Banco de dados e SQL
+- HTML e CSS
+- Git e GitHub (um projeto novo por mês)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiência anterior
+Monitoramento e cadastro operacional — atenção a detalhe, registro preciso e trabalho sob pressão.
+
+## Meta
+Construir projetos reais, entrar como estagiário de TI e evoluir para engenheiro de software trabalhando com IA e dados.
+
+📍 São Paulo, Brasil · Inglês em evolução diária
